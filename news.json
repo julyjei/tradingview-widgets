@@ -1,12 +1,30 @@
 {
-  "lastUpdated": "2026-11-30 06:00 KST",
+  "lastUpdated": "2026-11-30 12:06 KST",
   "itemCount": 30,
-  "feedOk": 20,
-  "feedFail": 0,
+  "feedOk": 19,
+  "feedFail": 1,
   "items": [
     {
-      "title": "네달만에 기준 금리 0.75% 껑충…주담대 평균 금리 5% 이자상환 부담",
-      "summary": "네달만에 기준 금리 0.75% 껑충…주담대 평균 금리 5% 이자상환 부담 강원일보",
+      "title": "한국은행, 기준금리 3.25%로 인상…주담대 이자 부담 커진다",
+      "summary": "한국은행, 기준금리 3.25%로 인상…주담대 이자 부담 커진다 뉴스후플러스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yZlEwTHlqcWJ4ZW51elJHQm9DOTJNU3RrU19mSkY5MzBfSGlJVXVTZUhRdmlIQ043djRHRl80eHVVTmFkTjhBU19yckM3RzdHR2FhNU5aQnJGdzJhcUIwbUhvYm9OVG9WRllENkpn?oc=5",
+      "source": "뉴스후플러스",
+      "category": "거시·통화정책",
+      "market": "국내",
+      "pubDate": "2026-11-30"
+    },
+    {
+      "title": "한은 기준금리 인상에 시중은행 예·적금 금리 줄인상",
+      "summary": "한은 기준금리 인상에 시중은행 예·적금 금리 줄인상 서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tcWR5ekxPNnlFaUd4bFZ6NWF3SnlDNzljOWpFM0lVdUVyQUZqVGRpSWNWZ1ZiQmlJLUtUTXk2dWVHWE90YVdlNkZ2bVZyRW11YmoxcXlfUHJtdnkycXRyODNFcGY?oc=5",
+      "source": "서울경제TV",
+      "category": "거시·통화정책",
+      "market": "국내",
+      "pubDate": "2026-11-30"
+    },
+    {
+      "title": "넉 달 새 기준 금리 0.75% 껑충…주담대 평균 금리 5% 이자상환 부담",
+      "summary": "넉 달 새 기준 금리 0.75% 껑충…주담대 평균 금리 5% 이자상환 부담 강원일보",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwWGRJZTBHRlVuUzNqY1B1VUo4NWE2YjNBb1VuVVlYempQREFKb2ZnNXo5Y0VGeXFtZWRuZ0Rrc2h0RkMwZnkxWENvSmxiNFViRC1uTkZsNGp3Z2s?oc=5",
       "source": "강원일보",
       "category": "거시·통화정책",
@@ -14,263 +32,245 @@
       "pubDate": "2026-11-30"
     },
     {
-      "title": "기준금리 3.25%, 더 올린다는데…김영익 \"내년 하반기 인하 가능성\"",
-      "summary": "기준금리 3.25%, 더 올린다는데…김영익 \"내년 하반기 인하 가능성\" 뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rR3BwLWptTHFEUGdMaXR2YVlPOXYzS0V4a2ZCZ0luT2xlWEs3U1oyWGJIRFBTUjJHYjdxM21rdDN2X2NnZzlOajBlcDhfMXdfa2Q0QTdLWmJhYURnYmgwRzZn?oc=5",
-      "source": "뉴스1",
+      "title": "기준금리 인상에 은행 예금금리 줄줄이 오른다, 연 4%대 상품 속속 등장 💰",
+      "summary": "기준금리 인상에 은행 예금금리 줄줄이 오른다, 연 4%대 상품 속속 등장 💰 뉴닉",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRdlNsZXh2dE42OFlCNko5azFOZHNDNFNHV1VFQzVmZS1pcGlvZGdkSGNoMWRXWkJLWDdEcmpWM0tCNjZsR3h3ZWpjSm82a2ZfRHBr?oc=5",
+      "source": "뉴닉",
       "category": "거시·통화정책",
       "market": "국내",
       "pubDate": "2026-11-30"
     },
     {
-      "title": "美 11월 신규 고용 8만5000명 전망…연준 금리 인상 변수",
-      "summary": "美 11월 신규 고용 8만5000명 전망…연준 금리 인상 변수 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWm93X1pCa0J5SV9xZ3JMTzlpRnZxeWpKY25VSDlobE1iOFpZeU5VbF9YbURwUHFNV21NdWxjdGNXM01uYm1iQ09fcUYwb1ZZOW9OdHdHUGc4eS05Z3hhWnAtTnIxTWY2ckRjLWsxVzJidFJwb3UwS1dmaDFuWDFPcXk2aU5ncTlC?oc=5",
+      "title": "고금리·AI 거품론·美 관세 … 반도체 호황 속 ‘삼각파도’ 대비해야",
+      "summary": "고금리·AI 거품론·美 관세 … 반도체 호황 속 ‘삼각파도’ 대비해야 제이누리",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1USWRGM2tpQ2U0Vkp4dDZHOE0ybkhSbnlPeFJvVmtsZ2R1SEdocnRzRTdpZXZBTzgzamhTdzRiY3Fma1BnZ2R0N2FpbGtwc3Z4MDRsbW9VNjdiM0FM?oc=5",
+      "source": "제이누리",
+      "category": "거시·통화정책",
+      "market": "국내",
+      "pubDate": "2026-11-30"
+    },
+    {
+      "title": "기준금리 오르자 은행 예금금리도 줄인상···연 4%대 정기예금 속속",
+      "summary": "기준금리 오르자 은행 예금금리도 줄인상···연 4%대 정기예금 속속 서울파이낸스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YRlR2RWFjY2VSVEN5Z1AwdnpENGo1Mm5uSWNwR1Vpazgzelo1UVlTWktlcTlOdmt4WGYyUHFWUjI4OWs0NXRvM1JPOExZRWxNWHgwTjM3al9UMWlCZUhrZVFYNjVRVEduTXc?oc=5",
+      "source": "서울파이낸스",
+      "category": "거시·통화정책",
+      "market": "국내",
+      "pubDate": "2026-11-30"
+    },
+    {
+      "title": "한은 기준금리 인상에 은행 예금금리 '꿈틀'…대출금리도 상승 압력",
+      "summary": "한은 기준금리 인상에 은행 예금금리 '꿈틀'…대출금리도 상승 압력 ER 이코노믹리뷰",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZZUJWUXJwTlJmSF9vd2s0Y195MF9zRnFrRFNSUmxfT01IZ1I0T3ZELWdheDE3VUMwSXFNTl9qOXNSSU1YYjFlUzY3MXNaWkgxQldHY1J4MkUwZzZHcUVPUlhPdnN3RHZoR0t6Ug?oc=5",
+      "source": "ER 이코노믹리뷰",
+      "category": "거시·통화정책",
+      "market": "국내",
+      "pubDate": "2026-11-30"
+    },
+    {
+      "title": "SG \"연준 금리 인상 종료되는 내년 3월전까지 증시 상승 어려워\"",
+      "summary": "SG \"연준 금리 인상 종료되는 내년 3월전까지 증시 상승 어려워\" 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aMlFfUVhGUEd1VjV1RjE0NDZMdTdRVHQwMndGbVFKNmVRVFM3UXBpOEw0aHVPeGcxb0RQOUJQSUJUUTA4akhoY0JMQW8zWVlON2lsTzlNbXlWVkhrdmZ6TjhIWXdtX29wbk42bWo1dng?oc=5",
+      "source": "연합인포맥스",
+      "category": "거시·통화정책",
+      "market": "미국",
+      "pubDate": "2026-11-30"
+    },
+    {
+      "title": "[김대호 인물] 미셸 보먼 \"금리인상 블랙아웃\" ... 미국 연준(Fed ) 부의장",
+      "summary": "[김대호 인물] 미셸 보먼 \"금리인상 블랙아웃\" ... 미국 연준(Fed ) 부의장 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeFRZeVV2MUlQS3VVQmRWY1pZNmFnNGEtWEh6bG9PeEhHejR0bHFoUG00RTFVZEtHMHl0Nmd2dHB5Z243U256SWdHYW5EZFJnNzJmS2U0aUJJTEMybXVZR0xfX0pDMUpPYmFWRF9JdTQ1ZzJ6RHA0TjRkbUZKN3NHM3R4VDdNWUU?oc=5",
       "source": "글로벌이코노믹",
       "category": "거시·통화정책",
       "market": "미국",
       "pubDate": "2026-11-30"
     },
     {
-      "title": "美 백악관 \"첨단 AI 칩 중국 유입 확인되면 수출 규제 강화\"",
-      "summary": "美 백악관 \"첨단 AI 칩 중국 유입 확인되면 수출 규제 강화\" 뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91NUlWamRrUm13T2RVOVU5MlE2cGdHQV9yWEFDcWZjZTNZYmVCODZoeHVMZExRVnk1LWl5bmZTUUwtR0JTM205RzBEY3l3UXRiZlZwTVhxRkU?oc=5",
-      "source": "뉴스1",
+      "title": "12월 산타랠리 '빨간불' … 열쇠는 연준 인상 뒤 '금리 하락'",
+      "summary": "12월 산타랠리 '빨간불' … 열쇠는 연준 인상 뒤 '금리 하락' 뉴데일리 경제",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10Z21vcWRSS3VTRDVoU0VNUElXM0hQbkV3bjNJOGV2dTRhNDNqcWY3RGVUTS0xaU54YzVyNk9EUEQwUERJdHhrdzdoSkZkSUZGX0J0aVVFeC1LN1FDVy1iUVUzN2Z2SjdpSmNZVmZSRVUtaHFqbmY3SDc1QdIBgAFBVV95cUxNcmp2SnpnR2N2QnlMTUh3NmxFZ1Z3SUdUYy00NnU4MDFkSUQxYko5bXJoTkN2OU5mOXpUY1lvNEVJTGduNm1vaWIxTmtKVzRMdXNWd2FpNGlfd0dZTEl1UjdCRVQ1Z1dITUN6VktBaktmWWE2VGRoNVNab045QlpCNQ?oc=5",
+      "source": "뉴데일리 경제",
+      "category": "거시·통화정책",
+      "market": "미국",
+      "pubDate": "2026-11-30"
+    },
+    {
+      "title": "“고용 탄탄, 물가는 여전”…연준, 12월 기준금리 인상 무게｜Global Money Club",
+      "summary": "“고용 탄탄, 물가는 여전”…연준, 12월 기준금리 인상 무게｜Global Money Club 중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lQ1JNWUdNMm95WnhOc1otZUdSVHdfdDlNSTlHXy0ySWo5Rm1KVEJHQjgzUTVjNHhFb0JuUVM5eXoyQjB0Q3VkY19la2NBYkZfYVhhNy16OWp5QVk?oc=5",
+      "source": "중앙일보",
+      "category": "거시·통화정책",
+      "market": "미국",
+      "pubDate": "2026-11-30"
+    },
+    {
+      "title": "고용지표, 연준 매파 기조 누그러질까…AI 투자심리 가 젠슨 황 의회 증언[이번주 美 증시는] - 머니투데이",
+      "summary": "고용지표, 연준 매파 기조 누그러질까…AI 투자심리 가 젠슨 황 의회 증언[이번주 美 증시는] - 머니투데이 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfLWdOTU9WVHN2ajZfVkRpaVZIN2laYWllem1KV3RDMEs4b0c0b3BMalk3Yk5MZTR0RHlmMUlwcTcwMFA0d1ZyUFEtS2E0SElWOU5CeGF3ZGVqNW9US1dPYzRVejloNThhLWp3amJR0gFuQVVfeXFMUF8tZ05NT1ZUc3ZqNl9WRGlpVkg3aVphaWV6bUpXdEMwSzhvRzRvcExqWTdiTkxlNHREeWYxSXBxNzAwUDR3VnJQUS1LYTRISVY5TkJ4YXdkZWo1b1RLV09jNFV6OWg1OGEtandqYlE?oc=5",
+      "source": "머니투데이",
+      "category": "거시·통화정책",
+      "market": "미국",
+      "pubDate": "2026-11-30"
+    },
+    {
+      "title": "금리 3번 더 오르나…美 채권시장, 이번 주 고용지표에 촉각",
+      "summary": "금리 3번 더 오르나…美 채권시장, 이번 주 고용지표에 촉각 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXRnT0xXN2c2MURtdGZ1LURXMGRHcnIxYnFtX2IzeGVBSW5ZRklnOWtnNEY0eXZjSF91NV9zYldHd2RJVGtoT2VOMGlYajdfZmVJcmJZOE1WNFEtV3ZEUlFiRklwcDlDR1k3Rk1hQllCaUI2QWVlbTBIZHdqMTJJVA?oc=5",
+      "source": "이데일리",
+      "category": "거시·통화정책",
+      "market": "미국",
+      "pubDate": "2026-11-30"
+    },
+    {
+      "title": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니]",
+      "summary": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니] KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kbUJmU2VpNnh4WmM3dDJHaU9IOF8waXp2MnhFZWdKQ2tibFQ3bW0zdlFFSl9Wb01hZ3pZcXcycWhkS2tQTWVuR2M2MVRja2FmVnZWVnpNT1QzT2s?oc=5",
+      "source": "KBS 뉴스",
+      "category": "거시·통화정책",
+      "market": "미국",
+      "pubDate": "2026-11-30"
+    },
+    {
+      "title": "중국 화웨이 AI 반도체로 자급체제 역부족, 미국 규제에 피지컬 AI와 에이전트 격차 확대 전망",
+      "summary": "중국 화웨이 AI 반도체로 자급체제 역부족, 미국 규제에 피지컬 AI와 에이전트 격차 확대 전망 비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MblZfcUY4alZ2NzNoUkRSMEFQMElaZ0FROVZudGkwRHJSVzBOOGplbzJ1cFJBRUR6TldvSHNERWlyRUZmdDdJeVRuYkZhQmhkS3g2NXNuV1FVSjRzYVF0M09INUVXLTUyN1lRRkdBQ3VlZzQ?oc=5",
+      "source": "비즈니스포스트",
       "category": "산업·섹터",
       "market": "국내",
       "pubDate": "2026-11-30"
     },
     {
-      "title": "나스닥, 하루 23시간 거래 시대 추진…글로벌 투자자 접근성 확대",
-      "summary": "나스닥, 하루 23시간 거래 시대 추진…글로벌 투자자 접근성 확대 제민일보",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZVXRxTy1kQ1dVUXpfVVRlMGVnY29aSUNQRUVGbVA4OE1pTXFJbTFiVXF3ZDkwX09GcklrenlLdzBCQXRudVVxMWNZc1VXVTZBMlZBclhHZGkzZzAwS2Jja0lWTUtxdw?oc=5",
-      "source": "제민일보",
+      "title": "中 AI 반도체 숨통 조이는 美…TSMC·삼성·엔비디아까지 규제 파장",
+      "summary": "中 AI 반도체 숨통 조이는 美…TSMC·삼성·엔비디아까지 규제 파장 테크월드",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1Yk94SEYtd2dpc1NnY1NmN3F2d0V0eGZIOElEMWdXQzQ4VWpLaEt2RXZUd3hqQlc0YkhNNXhXVnNkWlA0OWVhTk5QQU0xVVlYcjltYV9vQjI5Mm5kOHMtSDRETlVTeWhw?oc=5",
+      "source": "테크월드",
+      "category": "산업·섹터",
+      "market": "국내",
+      "pubDate": "2026-11-30"
+    },
+    {
+      "title": "美 백악관 \"첨단 반도체 中 유출 확인 시 수출 규제 강화\"",
+      "summary": "美 백악관 \"첨단 반도체 中 유출 확인 시 수출 규제 강화\" 블루밍비트",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54VXFpQmQwRkc4NDB6ZERmTWZSajVTbTJ2ZmVMN3VBVy1ZdUFSNmpIV0R0ODFJMk9HcjZoVkc5dWVZX3FhOXlFSGdFbFRkSUZs?oc=5",
+      "source": "블루밍비트",
+      "category": "산업·섹터",
+      "market": "국내",
+      "pubDate": "2026-11-30"
+    },
+    {
+      "title": "관세 15% 지켰더니 이번엔 디지털…美, 쿠팡 제재 고리로 플랫폼 규제 정조준",
+      "summary": "관세 15% 지켰더니 이번엔 디지털…美, 쿠팡 제재 고리로 플랫폼 규제 정조준 하이뉴스",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SOG9DZTNMaG1hNy1lcHhtRjJNck1MSGN6MWg1ci0yM1ZjWkRwYUtwOHB3UnpVdDIyeUFqMWpkZXlZMHJSMDh0QWhEUjh6WkpzN3VDZGVreG5qcm5Yd3FIWnVBNzBybzBzTlA0S2N5RURZUm9uREg4?oc=5",
+      "source": "하이뉴스",
+      "category": "산업·섹터",
+      "market": "국내",
+      "pubDate": "2026-11-30"
+    },
+    {
+      "title": "스포츠 베팅 규제 직면한 칼시…中企 소액보험 진출",
+      "summary": "스포츠 베팅 규제 직면한 칼시…中企 소액보험 진출 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ONU04VFhYeU95dG56MHBRaVJlSUhpVzBHRTdmXzE5NjIxb2haSnRiVFpGS19RbENDc2tZZGdsM1B5cHFfTnVkN0M2R25ZdXhjMUs1NVplVllLdw?oc=5",
+      "source": "한국경제",
+      "category": "산업·섹터",
+      "market": "국내",
+      "pubDate": "2026-11-30"
+    },
+    {
+      "title": "엔비디아, 동남아 서버 출하 중단…美 中규제에 글로벌 HBM시장 충격파",
+      "summary": "엔비디아, 동남아 서버 출하 중단…美 中규제에 글로벌 HBM시장 충격파 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HRzg4OGxWekk5V0VUSDNRVWR1MC1tVTF0a3dwSC1tMThGNjNoOF8tb3RwWUlLM24xaUlkYUx1cGZRMUg3VmpuOV9lbHNOTXViQkRoLQ?oc=5",
+      "source": "이투데이",
+      "category": "산업·섹터",
+      "market": "국내",
+      "pubDate": "2026-11-30"
+    },
+    {
+      "title": "“더 강해진 규제” 美의회, 블랙웰 中 판매 18개월 금지 추진",
+      "summary": "“더 강해진 규제” 美의회, 블랙웰 中 판매 18개월 금지 추진 헤럴드경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5obTBadC1PcW9hQUVZOUN2RDAzOXE4NmxQRl95YXFBY3NnTVJjcUZYTG5RY3dRNXc2RDFXcFY2SndRZ2wxT1FpeXZzdWstdThrOW43YTR3?oc=5",
+      "source": "헤럴드경제",
+      "category": "산업·섹터",
+      "market": "국내",
+      "pubDate": "2026-11-30"
+    },
+    {
+      "title": "[뉴욕증시 금주 전망] 젠슨 황 의회 청문회·美 고용지표 촉각…AI 투자심리 분수령",
+      "summary": "[뉴욕증시 금주 전망] 젠슨 황 의회 청문회·美 고용지표 촉각…AI 투자심리 분수령 굿모닝경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uanJkVVpEcnFRdFp5cnlONVZoUEJFVmhMZUI3STFxMWtzcDRNcHBveUZMdmVOcFBpaVdmd2syUjkwVTdmWDlBMDRQeFJZbDZGNi1qamFONndtTmE5NGlvVi1CRVBPTnpzR3JwSQ?oc=5",
+      "source": "굿모닝경제",
+      "category": "산업·섹터",
+      "market": "국내",
+      "pubDate": "2026-11-30"
+    },
+    {
+      "title": "S&P500 선물, 기술주 반등 흐름에 상승…美 국채금리↑",
+      "summary": "S&P500 선물, 기술주 반등 흐름에 상승…美 국채금리↑ 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQN25NektpeTBUcmhPc1JFUTdqVXNHRGN0dGoxTDdTRlBTOTVicmtwTnpyTGJJQkt0NHBMWFIteTJMRXpiZElXT2xJYTFkUXFvTHBNRmNhNnA2TGxwY1BlS3Z5TUl6a0dOa1h1MzNSclo?oc=5",
+      "source": "연합인포맥스",
       "category": "시장흐름",
       "market": "미국",
       "pubDate": "2026-11-30"
     },
     {
-      "title": "[칼럼] 유증 철회 기우 씻어낸 경남제약, 실적이 증명한 저력",
-      "summary": "[칼럼] 유증 철회 기우 씻어낸 경남제약, 실적이 증명한 저력 팜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1WVhtc0RmdXk1ZlZwZ0E5MzV3emdYakZnekxadldLMmlMZ25KTlBOd0JXQkVYRC0yeEU2Y0ZfTnhQZ01nYjh4RTdKM3dhdG1rTjdwVlVOb0tBRUlCVVNLcUkyNkVpX25XVnF1bQ?oc=5",
-      "source": "팜뉴스",
-      "category": "실적·공시",
-      "market": "글로벌",
-      "pubDate": "2026-11-30"
-    },
-    {
-      "title": "푸본현대생명, ‘턴어라운드의 해’ 성과 가시화… 3분기 보험손익 128% 증가",
-      "summary": "푸본현대생명, ‘턴어라운드의 해’ 성과 가시화… 3분기 보험손익 128% 증가 한국보험신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iZWRuTXdXdTl1VHhtcHQyUS04VVVSUHdmWktTR196NWIwVDFWYm1rbVYyOUhIby1yLXl4a2pIbzF4SHQyd3hLQXpEbThIXzZ0djNGVkNGSUl3d0ZGc0t4UVJvcVJObWFxaUtF0gFvQVVfeXFMTWs1UjlPZGRnT0tZenZyUTBMUUxBWWwxVlcwaHFIT0ZRYVFRRVNmNG9NWnl3Q0puWVBITGR4UVp6M3l5VEZZTWpLa2xwU29Ody02SWxSV0RsRUJXWE1HWW1LclI4NU02R3VCWjZxWFlF?oc=5",
-      "source": "한국보험신문",
-      "category": "실적·공시",
-      "market": "글로벌",
-      "pubDate": "2026-11-30"
-    },
-    {
-      "title": "루브릭, 30일 3분기 실적 발표…콜은 12월 1일 오전 7시",
-      "summary": "루브릭, 30일 3분기 실적 발표…콜은 12월 1일 오전 7시 비건뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VdnVQUGxMLXBLc1hZQ1ROLW81cEF3V0czSVBTVHRDMGhVX010NEtONGdHYXg2ak4tYXpwMnJuZ2V5XzZ6dVVlUDRxYm1neEQtTmswTTA0NFFmd1RqZjhmd2RfRi1TZw?oc=5",
-      "source": "비건뉴스",
-      "category": "실적·공시",
-      "market": "글로벌",
-      "pubDate": "2026-11-30"
-    },
-    {
-      "title": "우주서 보이는 현대차 사막 주행시험장…누적 테스트 3540만㎞ 달성",
-      "summary": "우주서 보이는 현대차 사막 주행시험장…누적 테스트 3540만㎞ 달성 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KRmR0bXhjeFJFR3ctZGRZX1M0NzZheEZLa0lnVmMzazgta01hb2Vsb003ZEZySXoyUDFpUGFtS2l4bHNSaUFDcy1kS3A4TmhfVmxqNzN0MWNkNEJVcjA2UTFn?oc=5",
-      "source": "한겨레",
-      "category": "개별기업",
-      "market": "국내",
-      "pubDate": "2026-11-30"
-    },
-    {
-      "title": "싼타페 콘솔·투싼 견인기술, 현대차·기아 사내 공모전서 나왔다",
-      "summary": "싼타페 콘솔·투싼 견인기술, 현대차·기아 사내 공모전서 나왔다 이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPclMxNktJam41MTRxWktOMW1yVXNhTzYwVWo3RzdVVXVlbkphVXE0c05QaHZCWnczc0dPUFhRTkxZNktkM2ZldFllWjlKVXlaeTFmMXprZWFla0QtUk90ZXp1Z0NhNmJxcVlWZGlzcHczNDk2UkxwWGRyNTFKZ2Y4Tw?oc=5",
-      "source": "이데일리",
-      "category": "개별기업",
-      "market": "국내",
-      "pubDate": "2026-11-30"
-    },
-    {
-      "title": "반년 만에 64% 폭락한 현대차…김구라 \"70만원일 때 왜 못 팔았나\" 후회",
-      "summary": "반년 만에 64% 폭락한 현대차…김구라 \"70만원일 때 왜 못 팔았나\" 후회 뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2ZWZVdlNOaHZzTmhqVkhsajVQeEpzZ3k0MFR0OGYzdDZXYnZtZXVVODV2TDFjaWY3WE9ldC1tZnUxRzRCcHkxdmV0Ty1IaWhCbzRPSmMxOG1wZS1RSzYxak1R?oc=5",
-      "source": "뉴스1",
-      "category": "개별기업",
-      "market": "국내",
-      "pubDate": "2026-11-30"
-    },
-    {
-      "title": "현대차, 美사막서 지구 883바퀴 질주 극한 주행시험",
-      "summary": "현대차, 美사막서 지구 883바퀴 질주 극한 주행시험 동아일보",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHcHN1NGUyR25rVUxib0RsdThLcGplbHB2ZFJXY21UVGxSLUF2Tm1yVlp4TDN2S1BCNThJNGZjbG9uVnVLM2tWUTIxLXZ2U1B6Q01Jb2dOU1RtM1FNaUtXUXYtV2RKd9IBZkFVX3lxTFBHcHN1NGUyR25rVUxib0RsdThLcGplbHB2ZFJXY21UVGxSLUF2Tm1yVlp4TDN2S1BCNThJNGZjbG9uVnVLM2tWUTIxLXZ2U1B6Q01Jb2dOU1RtM1FNaUtXUXYtV2RKdw?oc=5",
-      "source": "동아일보",
-      "category": "개별기업",
-      "market": "국내",
-      "pubDate": "2026-11-30"
-    },
-    {
-      "title": "조선 3사 수장 인사…‘잘나갈때 바꾼’ 삼성重, ‘그대로 가는’ 한화오션, ‘역할 나눈’ HD현대",
-      "summary": "조선 3사 수장 인사…‘잘나갈때 바꾼’ 삼성重, ‘그대로 가는’ 한화오션, ‘역할 나눈’ HD현대 대한경제",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12bTNkaFIydVJGTS0wWElYbk0tcFh3STdfekZBZ2FuSmZjYWMtNlIwdzZ0b0NIXzA5SVZjbGZPcFg1cmxUNWlBbVZXeW9XTGVPazR3OWFyX3NpdFNXTkpjcDByLXJUd210RnlwZXNfY0FyWTZK?oc=5",
-      "source": "대한경제",
-      "category": "개별기업",
-      "market": "국내",
-      "pubDate": "2026-11-30"
-    },
-    {
-      "title": "우주 종합 솔루션으로 글로벌 시장 공략나서",
-      "summary": "우주 종합 솔루션으로 글로벌 시장 공략나서 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd2tiUllReEdOWW0xclQwVFQ3cnplMzFMTDNmaE1aVHFyRkIxcEQ0cEtjUWthendvMjNSMTZ5dDAyeFNoWWM0X2VUZENzbENxbVFELUYtMnNxWm91WGFXd29kdzhPc1dQS0NrZHZXdm5XalNEWFdSSnN3OFVLRWl6ZVdPTktDTk5QaF93TG1Dcw?oc=5",
-      "source": "조선일보",
-      "category": "개별기업",
-      "market": "국내",
-      "pubDate": "2026-11-30"
-    },
-    {
-      "title": "[The Company] 우주·방산·해양 앞세워 시장 공략",
-      "summary": "[The Company] 우주·방산·해양 앞세워 시장 공략 중앙일보",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03YVkyVDdtRjhRZXZoLXExbjlOdDcwaFJuQkhDSUN2N09nSzJYSVJyZGl6LU96UW5yckZPdHV6bkRrajQxNWZmc2laN1poMWRReHFTb2J3?oc=5",
-      "source": "중앙일보",
-      "category": "개별기업",
-      "market": "국내",
-      "pubDate": "2026-11-30"
-    },
-    {
-      "title": "카카오 주가 17만원→3만원…김범수, 요즘 사석서 꺼내는 말",
-      "summary": "카카오 주가 17만원→3만원…김범수, 요즘 사석서 꺼내는 말 중앙일보",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4b203NGE1Zmh3c2tNTWQyOC1IM3V5NHhBY25LYTV0OWpOdURmek9XSnNwR0MwVXJRaG5iWnUzSU1HMER3M09NaDljQnBia2Ryb0d1NmZ3?oc=5",
-      "source": "중앙일보",
-      "category": "개별기업",
-      "market": "국내",
-      "pubDate": "2026-11-30"
-    },
-    {
-      "title": "\"카톡 신화, AI로 재연\" 카나나 스페이스 등 신사업 승부수 - 머니투데이",
-      "summary": "\"카톡 신화, AI로 재연\" 카나나 스페이스 등 신사업 승부수 - 머니투데이 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yckJBWjhBS3h6eUhFV3dReTRIRkRwRVM3ZEtQMTBmWlJ0bDZBOEdwYU5IX0lDd2pOZ3NSQmk2aU9PZmR5X2ZEdVRDc3h0VlFMeWRuLThheWhKcldVa2hna3VmclY2VDBwWFI2Nmo5Nm42N3NZekhhZzNR0gF6QVVfeXFMTXJyQkFaOEFLeHp5SEVXd1F5NEhGRHBFUzdkS1AxMGZaUnRsNkE4R3BhTkhfSUN3ak5nc1JCaTZpT09mZHlfZkR1VENzeHRWUUx5ZG4tOGF5aEpyV1VraGdrdWZyVjZUMHBYUjY2ajk2bjY3c1l6SGFnM1E?oc=5",
+      "title": "AI 반등 무한 신뢰…반도체 3배·앤트로픽·나스닥100 순매수[서학픽] - 머니투데이",
+      "summary": "AI 반등 무한 신뢰…반도체 3배·앤트로픽·나스닥100 순매수[서학픽] - 머니투데이 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZMDk5SkJybUZ3dEtNbnJ3SlY2bzJwMVluRkx0S05GS1pkdFJrSTlHZUpWNmtHMlZ1WnhzMWdZZlFrQkY1S0h0cXpKaUVfbEw1NEZSSTFLamJSSy1KYmdLM2paNm80VlNz0gFuQVVfeXFMTjdaWUhQRWJhdmlxbkZPSDlDSTdkby1HUFFQLXYwc3hoZTFhUGllMDdoYWphWmxVcXVnX3RBcjk2ZkZhWDJDUTRJcERGTU9zUlpmZ0l0TmwxVXdramZRVHVPeFNJOFJ4eWgwcGtVWFE?oc=5",
       "source": "머니투데이",
-      "category": "개별기업",
-      "market": "국내",
-      "pubDate": "2026-11-30"
-    },
-    {
-      "title": "메모리 부족은 그대로인데, SK하이닉스는 왜 고점에서 62% 내렸을까",
-      "summary": "메모리 부족은 그대로인데, SK하이닉스는 왜 고점에서 62% 내렸을까 네이버 프리미엄콘텐츠",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlcwbVFjaUlGd2dPZHJ0SG9iQkRtTGFOQ2lsY2ROd2FXTXpGcERpMUdkNmNOc2ozcGVMN0VoU3d2NnJ3WXVpYlZ2bGUzdjMyZzF2OThocm11SUdxTWhjN3N4TUVFZzd1WFBQODB4dTFBdUotOWY1d1ZYcERUcmRBamlXOE5XYVpKUjY0dnl5UUdaUQ?oc=5",
-      "source": "네이버 프리미엄콘텐츠",
-      "category": "개별기업",
-      "market": "국내",
-      "pubDate": "2026-11-30"
-    },
-    {
-      "title": "[IT는 지금] LG유플러스, 현대차기아 로보틱스랩과 5G SA로 ‘피지컬 AI’ 통신 실증 外 : 네이버 블로그",
-      "summary": "[IT는 지금] LG유플러스, 현대차기아 로보틱스랩과 5G SA로 ‘피지컬 AI’ 통신 실증 外 : 네이버 블로그 Naver Blog",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdG9NeHNDSjFjSVdGUEdnVjlESzZoZ3Q1TnlqNjJvSkVjN3FETzVnc0dCQnlLOUtUdHJyNTNRdWlsZ1VRTTZNbUVoNHVybE1lOXRWSXFNd0pSWmJ1SkNuOHlITXRzQUNYWjlZengzeUJjX2VOSXp3aEcwQm5xYkp1Nk9DVElnbERHVThucTFxYw?oc=5",
-      "source": "Naver Blog",
-      "category": "개별기업",
-      "market": "국내",
-      "pubDate": "2026-11-30"
-    },
-    {
-      "title": "처음 오신 분께 — 시그널노트는 매일 아침 제 해석을 채점합니다",
-      "summary": "처음 오신 분께 — 시그널노트는 매일 아침 제 해석을 채점합니다 네이버 프리미엄콘텐츠",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcEJ4dGdQTF9qR2kxcG5qUlJlMVlIOG5rQnpkazIxQXJTQUJ3b0Z3UTdDS05acEdiNGRmWG5ERzRnY3lGT0pUbDh3ZVhZeU9Mb3A3WjdvcHZkOE92bDBTOUV2eDZuLVVEMTNURlBCZHlkY1RaVEtfN0JhRHdrS2hkQ2JYZnBWSzA?oc=5",
-      "source": "네이버 프리미엄콘텐츠",
-      "category": "개별기업",
-      "market": "국내",
-      "pubDate": "2026-11-30"
-    },
-    {
-      "title": "삼성전자, 자체 휴머노이드 이사회에 시연… 춤-텀블링 동작보다 ‘일하는 로봇’에 집중",
-      "summary": "삼성전자, 자체 휴머노이드 이사회에 시연… 춤-텀블링 동작보다 ‘일하는 로봇’에 집중 동아일보",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zTS1Nakh5dG92MzR4NkdreXhXcWpmZndtRWtzTGRZQndrUTNTZTFzdWZzTUd3cS1BNFVQUVVpQUtfcVB4YXpZN2lHbmdPM1kycFFvV2xaSEZfSUwyaDlkLW5xUTQwOFlSVTNmYjNCeWVzX0J5NUHSAWZBVV95cUxQVGgzZ0Y4bmlENzJEUjJZTGpPOGhiTVprSGk5N2lDNlpSSTE3SmI3SFNCMkdNNHBNY19YMk92Z0JaREVXdWpUY0cyQkV6WXdwRF9Nc2NtQmlURWl3NkNVSkZ5Slk0eHc?oc=5",
-      "source": "동아일보",
-      "category": "개별기업",
-      "market": "국내",
-      "pubDate": "2026-11-30"
-    },
-    {
-      "title": "삼성전자, CES 2027서 첫 휴머노이드 로봇 공개 추진",
-      "summary": "삼성전자, CES 2027서 첫 휴머노이드 로봇 공개 추진 로봇신문",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82U1hEQUhYQVZSLUtrV0FrSTVjQl9sdlEzNDFDS25tUHVIOGxlN2lqM3BPZWJVRmdCcHg4V0hMQ2daNEVJaF9SNUJRZGpYZ1Q1ZHY4N1BDbklwQU5QelJqM244NnVQOWRRdTRzbg?oc=5",
-      "source": "로봇신문",
-      "category": "개별기업",
-      "market": "국내",
-      "pubDate": "2026-11-30"
-    },
-    {
-      "title": "“이재용이 직접 챙기더니”…삼성전자 30만원 기대 키우는 새 승부수, 내년 1월 공개",
-      "summary": "“이재용이 직접 챙기더니”…삼성전자 30만원 기대 키우는 새 승부수, 내년 1월 공개 데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JRnoyRVd1b09fWkpiM29UdG9KUnlpbmhudG51OEd0dFBJZDJGb01Id09TYUE1R1JGZl9feG56ZUlnWUhiaFMyUlp3LTdYQm53Vi1DQTBFWGlLV0ZWeDZPakpCVm03MHVHVGUtZg?oc=5",
-      "source": "데일리25",
-      "category": "개별기업",
-      "market": "국내",
-      "pubDate": "2026-11-30"
-    },
-    {
-      "title": "삼성전자, 내년 설비에 100조 써도 372조 남아..반도체 중심 고심 커진다",
-      "summary": "삼성전자, 내년 설비에 100조 써도 372조 남아..반도체 중심 고심 커진다 파이낸셜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nVm1xengwc2otb1YtdHRuanBodElqNXN4aG9GNmFTZU9MYjU3eE9xMTE5d3lCRkQxVXVJdS1LS1MzVUFnaDNXUk1qdEp1SjMzamlFV0phNlVFUQ?oc=5",
-      "source": "파이낸셜뉴스",
-      "category": "개별기업",
-      "market": "국내",
-      "pubDate": "2026-11-30"
-    },
-    {
-      "title": "Better Dividend Stock: Coca-Cola vs. MPLX",
-      "summary": "Better Dividend Stock: Coca-Cola vs. MPLX TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3d3d2cU1PdV9oWHBRZ29wUmVlbTVoX0NOY2xCVndES3Fnd2tYVk5RdjhfUFZHVnJhTGsyVEdYbWJtdjZxRHhYWlZBTG95LXA2LVRLRVRyUTRxV2szSWpMZE1MbEc3aUQ3RVpkQVNyQllfYWp2MkJ3?oc=5",
-      "source": "TIKR.com",
-      "category": "개별기업",
+      "category": "시장흐름",
       "market": "미국",
       "pubDate": "2026-11-30"
     },
     {
-      "title": "구글 딥마인드 새 수장 “AI 자기개선이 제미나이 도약 이끌어”",
-      "summary": "구글 딥마인드 새 수장 “AI 자기개선이 제미나이 도약 이끌어” 초이스스탁US",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UQ0x3UXIyMzduckl6RWJKTXBQcU5XTjhybXl5SGpIZjUxWDIwZWJWem9KaWg1LXFmQzdLQURPaGRqQ1E3azhxS05fbDZNR19OS1ZHNUxqSWVfODBsWjBEeXlUQXg4ZEk?oc=5",
-      "source": "초이스스탁US",
-      "category": "개별기업",
+      "title": "\"美대표지수를 하나에\"…미래운용, '미국3개지수액티브' 출시",
+      "summary": "\"美대표지수를 하나에\"…미래운용, '미국3개지수액티브' 출시 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qN2taN0tsTnRtV3F3eEF4VDdNemtFYkRFMG9YT3RTV2RRMlBGRXVxUDVtcDRRNEhYa3BvZ2sxVU5mQjB2WWpFVExOa3VFb0Y1dTlEQjdXamg4UzdIOWloWtIBYEFVX3lxTE9qN2taN0tsTnRtV3F3eEF4VDdNemtFYkRFMG9YT3RTV2RRMlBGRXVxUDVtcDRRNEhYa3BvZ2sxVU5mQjB2WWpFVExOa3VFb0Y1dTlEQjdXamg4UzdIOWloWg?oc=5",
+      "source": "연합뉴스",
+      "category": "시장흐름",
       "market": "미국",
       "pubDate": "2026-11-30"
     },
     {
-      "title": "\"애플이 우리 기술 훔쳤다\"…오픈AI, AI 기기 놓고 맞소송 > 시애틀 뉴스/핫이슈",
-      "summary": "\"애플이 우리 기술 훔쳤다\"…오픈AI, AI 기기 놓고 맞소송 > 시애틀 뉴스/핫이슈 SeattleN",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE43Z0h0UGNLeEdiNzEtb0JUb0gtNTFNZmRmOWJ3b3ZiZHNOMXJ0M1RlVktlSHlqbnJyb1pqYV9TakhUU01VYW9EUk1R?oc=5",
-      "source": "SeattleN",
-      "category": "개별기업",
+      "title": "나스닥 급반등 속 엔비디아 청문회·테슬라 주총 촉각",
+      "summary": "나스닥 급반등 속 엔비디아 청문회·테슬라 주총 촉각 네이버페이 머니스토리",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UeW44S0MzNkpoR0E1U0xEeWtLUTlONlk5bWMzOXZlNEw0ZUpyWE5pYlVZMVFyZzlIZW5FS2E0azhQLW9hRGFISWIwbDFEU01XS21IWGNXRUt4dw?oc=5",
+      "source": "네이버페이 머니스토리",
+      "category": "시장흐름",
       "market": "미국",
       "pubDate": "2026-11-30"
     },
     {
-      "title": "[윤재준의 월드뷰] 젠슨 황 소동, 亞 경제의 엔비디아 의존 드러내",
-      "summary": "[윤재준의 월드뷰] 젠슨 황 소동, 亞 경제의 엔비디아 의존 드러내 파이낸셜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rZFB5TDJUZU1QVGlXNHVYR2lZN1VIdGJtNzlvSVVCbDdKT2hVQkp5UnJyY2REYlhOLV9VVUlDeUhSUjBqMk5BcDNldzJYMWhuS1BXRlNIeF8xZw?oc=5",
-      "source": "파이낸셜뉴스",
-      "category": "개별기업",
+      "title": "[개장] 뉴욕증시, AI 기술주에 저가 매수 유입..고용보고서와 ’젠슨 황의 입’ 주목 By 알파경제 alphabiz",
+      "summary": "[개장] 뉴욕증시, AI 기술주에 저가 매수 유입..고용보고서와 ’젠슨 황의 입’ 주목 By 알파경제 alphabiz Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KZUZkdm41d3ZqTWtUVDcyamw0a052YkRQNk95MnBxNHhLb1lfZFpTQ1haTWZnamlSVDktSW0yVjhtRXdfM3hfdUZhdzdHUll6MExSX1VvcWZsWW5xMC1oRmZXcThCSEowZ2ZDTlhLM0o?oc=5",
+      "source": "Investing.com 한국어",
+      "category": "시장흐름",
       "market": "미국",
       "pubDate": "2026-11-30"
     },
     {
-      "title": "中 데이터센터에서 엔비디아 ‘블랙웰’ 발견",
-      "summary": "中 데이터센터에서 엔비디아 ‘블랙웰’ 발견 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN19EVjlCNk40dFktdVdtOExMYy1wUmhMWV9YMVJ6bk0zczdCM3k5OWwwc2ktaEE5dHl4NENpMHVVTWxtM0FDOUZURURxRk9XTlp3djdBejNWcXBVby1GaW9fcHNpbFNyT2QyUWZleGd0ZVFlakktX3lrd0pCNkNOcGFSZw?oc=5",
-      "source": "조선일보",
-      "category": "개별기업",
+      "title": "[e마켓오프닝] 코스피 2% 오른 5012 출발···5000선 재탈환 |",
+      "summary": "[e마켓오프닝] 코스피 2% 오른 5012 출발···5000선 재탈환 | 시사저널e",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzb1NET29XeUNFWnJZVm5ZR1V6TklMVjlaQlNEZi04RmdHRlhnT2x2djh0bVh0ZVhMd2V5VEFMTVJ6dTFTWndMWTBzSldBVzRKWWpmNDNtTERlZ3NvMFNXc3JfQmphOHNseHVtTmVnOVZoRnJVX3c?oc=5",
+      "source": "시사저널e",
+      "category": "시장흐름",
       "market": "미국",
       "pubDate": "2026-11-30"
     },
     {
-      "title": "젠슨 황, 美 의회 대응 법률팀 확대…엔비디아도 별도 지원 검토",
-      "summary": "젠슨 황, 美 의회 대응 법률팀 확대…엔비디아도 별도 지원 검토 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNHdOSmN3THFwWk1WZVRCTk9qR0JXOUNCYUFjVktXbU1tMXVrNkpYdUFnQTV6SDlEZDFsZmNjS09PcU1zOTR0UUNVX21kM0RYTGctOWxMRWRwdzNhbTFWRno2Z3FIS1pHYnFDUW1fVHgydXBLM3JvQ2t2bnJfYnl6TU1CNW01Y0J6?oc=5",
-      "source": "글로벌이코노믹",
-      "category": "개별기업",
+      "title": "다우존스·S&P500·나스닥을 한 바구니에",
+      "summary": "다우존스·S&P500·나스닥을 한 바구니에 스마트투데이",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HNUk3QnhSZGR2eVR0aHJ3V0dYckx1eVhGNUQ1UE5vbFlJeUpoNnpmUTJOOGhMeFpVRDM0OVVMOHNZdFdtbkpQS19oRFRiLXJIUUVfMTlzdF80WXJJdTJN?oc=5",
+      "source": "스마트투데이",
+      "category": "시장흐름",
+      "market": "미국",
+      "pubDate": "2026-11-30"
+    },
+    {
+      "title": "뉴욕증시 선물 상승세…젠슨 황 청문회·美 고용보고서 앞두고 반등 모색",
+      "summary": "뉴욕증시 선물 상승세…젠슨 황 청문회·美 고용보고서 앞두고 반등 모색 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRSG14RVE0bDV4ZF9oNTlYNTRBRUF4TTdfZnpwOW14Y29zS0lndjMzTmczLTVoSDE1QUtPWmhoR25NZTZPUnF5NDBfNWNvbFdrdThZWFhubWRjXzNJdUNhRjBvLXZOekU?oc=5",
+      "source": "뉴스1",
+      "category": "시장흐름",
       "market": "미국",
       "pubDate": "2026-11-30"
     }
